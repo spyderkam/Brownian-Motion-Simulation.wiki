@@ -1,3 +1,4 @@
+# <center>Brownian Motion Simulation<center/>
 ## Equation of Motion
 $$
   \dot{r}=\frac{\sum F}{b} \tag{1} \label{1}
