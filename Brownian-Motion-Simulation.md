@@ -57,9 +57,9 @@ For instance, the first element of the MSD of ``list = np.array([[0, 1], [2, 3],
 
 $$
 \begin{align*}
-    \texttt{MSD}[0] &= \frac{1}{3-1}\mathrm{SUM}\bigg(\Big[\big[{(5,\,4) - (3,\,2)}\big]^2,\ \big[(3,\,2) - (1,\,0)\big]^2\Big]\bigg)\\\\\\
-    &= \frac{1}{2}\mathrm{SUM}\Big(\big[{(2,\,2)^2},\  (2,\,2)^2\big]\Big) \\\\\\
-    &= \frac{1}{2}\mathrm{SUM}\Big(\big[ (4\,,4),\ (4\,,4)\big]\Big) \\\\\\
+    \texttt{MSD}[0] &= \frac{1}{3-1}\mathrm{SUM}\bigg(\Big[\big[{(5,4) - (3,2)}\big]^2,\ \big[(3,2) - (1,0)\big]^2\Big]\bigg)\\\\\\
+    &= \frac{1}{2}\mathrm{SUM}\Big(\big[{(2,2)^2},\  (2,2)^2\big]\Big) \\\\\\
+    &= \frac{1}{2}\mathrm{SUM}\Big(\big[ (4,4),\ (4\,,4)\big]\Big) \\\\\\
     &= \frac{1}{2}(4+4+4+4) \\\\\\
     &= 8
 \end{align*}
@@ -69,7 +69,7 @@ while its second and last element would be:
 
 $$
 \begin{align*}
-    \texttt{MSD}[1] &= \frac{1}{3-2}\mathrm{SUM}\bigg(\Big[\big[{(4,\,\,\,5) - (0,\,1)}\big]^2 \Big]\bigg)\\\\\\
+    \texttt{MSD}[1] &= \frac{1}{3-2}\mathrm{SUM}\bigg(\Big[\big[{(4,5) - (0,1)}\big]^2 \Big]\bigg)\\\\\\
     &= \mathrm{SUM}\Big(\big[{(4,4)^2}\big]\Big) \\\\\\
     &= 16 + 16 \\\\\\
     &= 32
