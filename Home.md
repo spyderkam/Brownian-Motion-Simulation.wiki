@@ -8,7 +8,7 @@ where $\sum F = F_\mathrm{Brownian} + F_\mathrm{drag}$ is <i><u>random</u> and t
 To computationally compute the advanced velocities at each point use:
 
 $$
-  \left(\dot{r}_x\right)_n = \frac{F_\mathrm{rand}}{b}  \tag{2}\label{2}
+  \left(\dot{r}_x\right)_n = \frac{F_\mathrm{Brownian}}{b}  \tag{2}\label{2}
 $$
 
 where Hooke's law is used for $F_{\mathrm{external}}$. The random forces $F_{\mathrm{rand}}$ can be scaled based on the initial velocity such that
