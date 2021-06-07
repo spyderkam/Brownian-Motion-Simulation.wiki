@@ -70,7 +70,7 @@ while its second and last element would be:
 $$
 \begin{align*}
     \texttt{MSD}[1] &= \frac{1}{3-2}\mathrm{SUM}\bigg(\Big[\big[{(4,\,\,\,5) - (0,\,1)}\big]^2 \Big]\bigg)\\\\\\
-    &= \mathrm{SUM}\Big(\big[{(4,&nbsp;4)^2}\big]\Big) \\\\\\
+    &= \mathrm{SUM}\Big(\big[{(4,4)(4,&nbsp;4)^2}\big]\Big) \\\\\\
     &= 16 + 16 \\\\\\
     &= 32
 \end{align*}
