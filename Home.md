@@ -2,15 +2,13 @@
 $$
   \dot{r}=\frac{\sum F}{b} \tag{1} \label{1}
 $$
-$$
-  \left(\dot{r}_x\right)_n = \frac{F_{\mathrm{rand}} + F_{\mathrm{external}}}{b} + \left(\dot{r}_x\right)_{n-1}  \tag{2}\label{2}
-$$
+
 where $\sum F = F_\mathrm{Brownian} + F_\mathrm{drag}$ is <i><u>random</u> and time-independent here</i>; $b$ is the drag coefficient. For starters, set the drag coefficient to $1$ and make $F$ a normally distrubuted random variable in 2D. <br>
 ## The Problem
 To computationally compute the advanced velocities at each point use:
 
 $$
-  \left(\dot{r}_x\right)_n = \frac{F_{\mathrm{rand}} + F_{\mathrm{external}}}{b} + \left(\dot{r}_x\right)_{n-1}  \tag{2}\label{2}
+  \left(\dot{r}_x\right)_n = 
 $$
 
 where Hooke's law is used for $F_{\mathrm{external}}$. The random forces $F_{\mathrm{rand}}$ can be scaled based on the initial velocity such that
