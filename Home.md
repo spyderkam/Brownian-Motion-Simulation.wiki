@@ -21,7 +21,7 @@ $$
   \right) \tag{3}\label{3}%
 $$
 
-where $\left({\dot{r}_x}\right)_{\mathrm{ave}}$ is the mean of all the generated forces over the drag coefficient. Please note that there is no necessity for the scale to be applied unless the scheme is to minimize/eliminate effects of initial velocity. <br>
+where $\left({\dot{r}_x}\right) _{\mathrm{ave}}$ is the mean of all the generated forces over the drag coefficient. Please note that there is no necessity for the scale to be applied unless the scheme is to minimize/eliminate effects of initial velocity. <br>
 
 
 #### Generating the Random Forces
