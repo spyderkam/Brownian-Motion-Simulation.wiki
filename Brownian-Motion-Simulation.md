@@ -77,3 +77,5 @@ $$
 $$
 
 The MSD should be linear with time; i.e. plotting $\log{(\mathrm{MSD})}$ vs $\log{(\Delta t)}$ should give a line with unit slope.
+
+### It's external
