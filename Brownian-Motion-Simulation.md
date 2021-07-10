@@ -78,4 +78,10 @@ $$
 
 The MSD should be linear with time; i.e. plotting $\log{(\mathrm{MSD})}$ vs $\log{(\Delta t)}$ should give a line with unit slope.
 
-### What is $F _{\mathrm{external}}}{b}$?
+## What are the external forces?
+$$
+\begin{align*}
+    &F _{\mathrm{FENE}} = 
+    &F _{\mathrm{excluded~volume}} =
+\end{align*}
+$$
