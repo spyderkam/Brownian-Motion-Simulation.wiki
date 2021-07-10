@@ -82,6 +82,6 @@ The MSD should be linear with time; i.e. plotting $\log{(\mathrm{MSD})}$ vs $\lo
 $$
 \begin{align}
     &F _{\mathrm{FENE}} = \\\\\\
-    &F _{\mathrm{excluded~volume}} = \sum _j k _{\mathrm{excluded \  volume}} \left( x - x _j \right)
+    &F _{\mathrm{excluded~volume}} = \sum _j  \left( x - x _j \right) k _{\mathrm{excluded \  volume}}
 \end{align}
 $$
