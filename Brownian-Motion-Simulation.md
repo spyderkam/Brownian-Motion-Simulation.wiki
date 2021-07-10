@@ -81,7 +81,7 @@ The MSD should be linear with time; i.e. plotting $\log{(\mathrm{MSD})}$ vs $\lo
 ## What are the external forces?
 $$
 \begin{align*}
-    &F _{\mathrm{FENE}} = 
+    &F _{\mathrm{FENE}} = \\\\\\
     &F _{\mathrm{excluded~volume}} =
 \end{align*}
 $$
