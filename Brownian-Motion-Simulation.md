@@ -3,7 +3,7 @@ $$
   \dot{\vec r}=\frac{\sum \vec F}{b} \tag{1} \label{1}
 $$
 
-where $\sum \vec F = \vec F_\mathrm{Brownian} + \vec F_\mathrm{drag}$ is <i><u>random</u> and time-independent here</i>; $b$ is the drag coefficient. For starters, set the drag coefficient to $1$ and make $F$ a normally distributed random variable in 2D. <br>
+where $\sum \vec F = \vec F_\mathrm{Brownian} + \vec F_\mathrm{drag}$ is <i><u>random</u> and time-independent here</i>; $b$ is the drag coefficient. For starters, set the drag coefficient to $1$ and make $\vec F$ a normally distributed random variable in 2D. <br>
 ## The Problem
 To computationally compute the advanced velocities at each point use:
 
