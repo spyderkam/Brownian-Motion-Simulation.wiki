@@ -1,17 +1,17 @@
 ## Equation of Motion
 $$
-  \dot{r}=\frac{\sum F}{b} \tag{1} \label{1}
+  \dot{\vec r}=\frac{\sum \vec F}{b} \tag{1} \label{1}
 $$
 
-where $\sum F = F_\mathrm{Brownian} + F_\mathrm{drag}$ is <i><u>random</u> and time-independent here</i>; $b$ is the drag coefficient. For starters, set the drag coefficient to $1$ and make $F$ a normally distrubuted random variable in 2D. <br>
+where $\sum \vec F = \vec F_\mathrm{Brownian} + \vec F_\mathrm{drag}$ is <i><u>random</u> and time-independent here</i>; $b$ is the drag coefficient. For starters, set the drag coefficient to $1$ and make $F$ a normally distributed random variable in 2D. <br>
 ## The Problem
 To computationally compute the advanced velocities at each point use:
 
 $$
-  \left(\dot{r}_x\right)_n = \frac{F _{\mathrm{rand}} + F _{\mathrm{external}}}{b} + \left(\dot{r} _x\right) _{n-1}  \tag{2}\label{2}
+  \left(\dot{\vec r}_x\right)_n = \frac{\vec F _{\mathrm{rand}} + \vec F _{\mathrm{external}}}{b} + \left(\dot{r} _x\right) _{n-1}  \tag{2}\label{2}
 $$
 
-where Hooke's law is used for $F _{\mathrm{external}}$. The random forces $F _{\mathrm{rand}}$ can be scaled based on the initial velocity such that
+where Hooke's law is used for $\vec F _{\mathrm{external}}$. The random forces $\vec F _{\mathrm{rand}}$ can be scaled based on the initial velocity such that
 
 $$
   \frac{F _{\mathrm{rand}}}{b} \quad\longrightarrow\quad \left(
