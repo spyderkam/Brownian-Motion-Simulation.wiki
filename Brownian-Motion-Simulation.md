@@ -14,10 +14,10 @@ $$
 where Hooke's law is used for $\vec F _{\mathrm{external}}$. The random forces $\vec F _{\mathrm{rand}}$ can be scaled based on the initial velocity such that
 
 $$
-  \frac{F _{\mathrm{rand}}}{b} \quad\longrightarrow\quad \left(
-    \frac{F _{\mathrm{rand}}}{b}
-  \right) _{\mathrm{scaled}} = \frac{ F _{\mathrm{rand}}}{b}\left(
-    {1 + \frac{F _{\mathrm{rand}}/b}{F _{\mathrm{rand}}/b +\left( {\dot{r}_x}\right) _{\mathrm{ave}}} }
+  \frac{\vec F _{\mathrm{rand}}}{b} \quad\longrightarrow\quad \left(
+    \frac{\vec F _{\mathrm{rand}}}{b}
+  \right) _{\mathrm{scaled}} = \frac{ \vec F _{\mathrm{rand}}}{b}\left(
+    {1 + \frac{\vec F _{\mathrm{rand}}/b}{\vec F _{\mathrm{rand}}/b +\left( {\dot{r}_x}\right) _{\mathrm{ave}}} }
   \right) \tag{3}\label{3}%
 $$
 
